@@ -1,3 +1,3 @@
-![LogicaFunzioni](https://github.com/StebaKite/ellipse/doc/logicaFunzioni.png)
+![LogicaFunzioni](https://github.com/StebaKite/ellipse/blob/master/doc/logicaFunzioni.png)
 
 
