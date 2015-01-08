@@ -1,4 +1,3 @@
 # Benvenuto nel Wiki di Ellipse.
-Il wiki fornisce informazioni utili allo sviluppo cercando di spiegare come sono fatte le cose.
-
-1. Logica delle funzioni
+Il wiki fornisce informazioni utili allo sviluppo.
+Ogni particolarità o comportamento di interesse può essere pubblicato su una pagina di questo wiki
