@@ -17,7 +17,7 @@ $(function() {
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
 ### Esempio
-`<table id="detail_table" class="detail">
+<table id="detail_table" class="detail">
 	<col style="width:40px;">
 	<col style="width:80px;">
 	<col style="width:150px;">
@@ -103,4 +103,3 @@ $(function() {
 	</tr>
 </tbody>
 </table>
-`
