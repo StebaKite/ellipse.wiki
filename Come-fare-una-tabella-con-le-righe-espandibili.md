@@ -16,3 +16,93 @@ $(function() {
 * su ogni riga `<tr>` che ha sottodettagli inserisci una `class="parent"` e assegna un `id=ID` _(può essere l'id di tabella che lega il sottodettaglio al suo parent_
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
+### Esempio
+
+`<table id="detail_table" class="detail">
+	<col style="width:40px;">
+	<col style="width:80px;">
+	<col style="width:150px;">
+	<col style="width:40px;">
+<thead>
+	<tr>
+		<th>ID</th>
+		<th colspan="2">Name</th>
+		<th>Total</th>
+	</tr>
+</thead>
+<tbody>
+	<tr class="parent" id="row123">
+		<td>123</td>
+		<td colspan="2">Bill Gates</td>
+		<td>100</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>A short description</td>
+		<td>15</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Another description</td>
+		<td>45</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>More Stuff</td>
+		<td>40</td>
+	</tr>
+
+	<tr class="parent" id="row456">
+		<td>456</td>
+		<td colspan="2">Bill Brasky</td>
+		<td>50</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>A short description</td>
+		<td>10</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Another description</td>
+		<td>20</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>More Stuff</td>
+		<td>20</td>
+	</tr>
+
+	<tr class="parent" id="row789">
+		<td>789</td>
+		<td colspan="2">Phil Upspace</td>
+		<td>75</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>A short description</td>
+		<td>33</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Another description</td>
+		<td>22</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>More Stuff</td>
+		<td>20</td>
+	</tr>
+</tbody>
+</table>
+`
+
