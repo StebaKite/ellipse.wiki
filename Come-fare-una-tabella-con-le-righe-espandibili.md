@@ -128,7 +128,6 @@ table.detail tr.parent {
 		<td>Terzo sottopreventivo</td>
 		<td>6000</td>
 	</tr>
-
 	<tr class="parent" id="row456">
 		<td>456</td>
 		<td colspan="2">Altro preventivo principale</td>
