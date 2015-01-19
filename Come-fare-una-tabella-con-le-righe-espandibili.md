@@ -27,7 +27,7 @@ table.detail tr.parent {
 * su ogni riga `<tr>` che ha sottodettagli inserisci una `class="parent"` e assegna un `id=ID` _(può essere l'id di tabella che lega il sottodettaglio al suo parent_
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
-### Esempio
+### Esempio di tabella coi dettagli espansi
 
 <table id="detail_table" class="detail">
 	<col style="width:40px;">
@@ -91,6 +91,8 @@ table.detail tr.parent {
 	</tr>
 </tbody>
 </table>
+
+### HTML
 
 `<table id="detail_table" class="detail">
 	<col style="width:40px;">
