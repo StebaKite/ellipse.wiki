@@ -47,7 +47,7 @@ table.detail tr.parent {
 		<td colspan="2">Preventivo principale</td>
 		<td>12500</td>
 	</tr>
-	<tr class="child-row123" style="color:gray;">
+	<tr class="child-row123" style="color:#ffffff;">
 		<td>&nbsp;</td>
 		<td>2007-01-02</td>
 		<td>Primo sottopreventivo</td>
