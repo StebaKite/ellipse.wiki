@@ -89,29 +89,5 @@ table.detail tr.parent {
 		<td>Terzo sottopreventivo</td>
 		<td>2000</td>
 	</tr>
-
-	<tr class="parent" id="row789">
-		<td>789</td>
-		<td colspan="2">Phil Upspace</td>
-		<td>75</td>
-	</tr>
-	<tr class="child-row789">
-		<td>&nbsp;</td>
-		<td>2007-01-02</td>
-		<td>A short description</td>
-		<td>33</td>
-	</tr>
-	<tr class="child-row789">
-		<td>&nbsp;</td>
-		<td>2007-02-03</td>
-		<td>Another description</td>
-		<td>22</td>
-	</tr>
-	<tr class="child-row789">
-		<td>&nbsp;</td>
-		<td>2007-03-04</td>
-		<td>More Stuff</td>
-		<td>20</td>
-	</tr>
 </tbody>
 </table>
