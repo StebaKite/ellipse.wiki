@@ -28,17 +28,6 @@ table.detail tr.parent {
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
 ### Esempio
-<script>
-$(function() {
-	$('tr.parent')
-		.css("cursor","pointer")
-		.attr("title","Click to expand/collapse")
-		.click(function(){
-			$(this).siblings('.child-'+this.id).toggle();
-		});
-	$('tr[@class^=child-]').hide().children('td');
-});
-</script>
 
 <table id="detail_table" class="detail">
 	<col style="width:40px;">
@@ -55,26 +44,26 @@ $(function() {
 <tbody>
 	<tr class="parent" id="row123">
 		<td>123</td>
-		<td colspan="2">Bill Gates</td>
+		<td colspan="2">Preventivo principale</td>
 		<td>100</td>
 	</tr>
 	<tr class="child-row123">
 		<td>&nbsp;</td>
 		<td>2007-01-02</td>
-		<td>A short description</td>
-		<td>15</td>
+		<td>Primo sottopreventivo</td>
+		<td>1500</td>
 	</tr>
 	<tr class="child-row123">
 		<td>&nbsp;</td>
 		<td>2007-02-03</td>
-		<td>Another description</td>
-		<td>45</td>
+		<td>Secondo sottopreventivo</td>
+		<td>4500</td>
 	</tr>
 	<tr class="child-row123">
 		<td>&nbsp;</td>
 		<td>2007-03-04</td>
-		<td>More Stuff</td>
-		<td>40</td>
+		<td>Terzo sottopreventivo</td>
+		<td>6000</td>
 	</tr>
 
 	<tr class="parent" id="row456">
