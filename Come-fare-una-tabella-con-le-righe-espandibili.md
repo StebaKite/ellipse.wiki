@@ -17,6 +17,18 @@ $(function() {
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
 ### Esempio
+<script>
+$(function() {
+	$('tr.parent')
+		.css("cursor","pointer")
+		.attr("title","Click to expand/collapse")
+		.click(function(){
+			$(this).siblings('.child-'+this.id).toggle();
+		});
+	$('tr[@class^=child-]').hide().children('td');
+});
+</script>
+
 <table id="detail_table" class="detail">
 	<col style="width:40px;">
 	<col style="width:80px;">
