@@ -11,6 +11,20 @@ $(function() {
 	$('tr[@class^=child-]').hide().children('td');
 }); 
 `
+Nel tuo CSS metti :
+
+`
+table.detail, table.detail td, table.detail th {
+	border-collapse:collapse;
+	border:1px solid black;
+}
+table.detail tr.parent {
+	font-weight:bold;
+}
+`
+
+
+
 
 ### Come si usa
 * su ogni riga `<tr>` che ha sottodettagli inserisci una `class="parent"` e assegna un `id=ID` _(può essere l'id di tabella che lega il sottodettaglio al suo parent_
