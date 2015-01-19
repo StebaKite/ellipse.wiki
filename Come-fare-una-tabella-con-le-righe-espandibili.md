@@ -91,3 +91,66 @@ table.detail tr.parent {
 	</tr>
 </tbody>
 </table>
+
+`<table id="detail_table" class="detail">
+	<col style="width:40px;">
+	<col style="width:80px;">
+	<col style="width:150px;">
+	<col style="width:40px;">
+<thead>
+	<tr>
+		<th>ID</th>
+		<th colspan="2">Descrizione</th>
+		<th>Totale</th>
+	</tr>
+</thead>
+<tbody>
+	<tr class="parent" id="row123">
+		<td>123</td>
+		<td colspan="2">Preventivo principale</td>
+		<td>12500</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>Primo sottopreventivo</td>
+		<td>1500</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Secondo sottopreventivo</td>
+		<td>4500</td>
+	</tr>
+	<tr class="child-row123">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>Terzo sottopreventivo</td>
+		<td>6000</td>
+	</tr>
+
+	<tr class="parent" id="row456">
+		<td>456</td>
+		<td colspan="2">Altro preventivo principale</td>
+		<td>3500</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>Primo sottopreventivo</td>
+		<td>500</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Secondo sottopreventivo</td>
+		<td>1000</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>Terzo sottopreventivo</td>
+		<td>2000</td>
+	</tr>
+</tbody>
+</table>`
