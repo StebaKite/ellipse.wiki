@@ -9,9 +9,10 @@ $(function() {
 			$(this).siblings('.child-'+this.id).toggle();
 		});
 	$('tr[@class^=child-]').hide().children('td');
-}); 
+});
+ 
 `
-Nel tuo CSS metti :
+Nel tuo CSS hai bisogno gli stili da applicare alla tabella espandibile, ad esempio :
 
 `
 table.detail, table.detail td, table.detail th {
