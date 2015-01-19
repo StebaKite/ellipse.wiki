@@ -1,7 +1,6 @@
 Se vuoi creare una pagina che elenca informazioni con la possibilità di espandere la singola riga e visualizzare sottodettagli, puoi usare questa function jquery:
 
-`
-$(function() {
+`$(function() {
 	$('tr.parent')
 		.css("cursor","pointer")
 		.attr("title","Click per espandere/collassare")
@@ -9,20 +8,17 @@ $(function() {
 			$(this).siblings('.child-'+this.id).toggle();
 		});
 	$('tr[@class^=child-]').hide().children('td');
-});
- 
-`
+});`
+
 Nel tuo CSS hai bisogno gli stili da applicare alla tabella espandibile, ad esempio :
 
-`
-table.detail, table.detail td, table.detail th {
+`table.detail, table.detail td, table.detail th {
 	border-collapse:collapse;
 	border:1px solid black;
 }
 table.detail tr.parent {
 	font-weight:bold;
-}
-`
+}`
 
 
 
