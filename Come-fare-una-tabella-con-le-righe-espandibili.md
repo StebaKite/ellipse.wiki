@@ -37,8 +37,8 @@ table.detail tr.parent {
 <thead>
 	<tr>
 		<th>ID</th>
-		<th colspan="2">Name</th>
-		<th>Total</th>
+		<th colspan="2">Descrizione</th>
+		<th>Totale</th>
 	</tr>
 </thead>
 <tbody>
