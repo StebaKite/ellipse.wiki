@@ -4,7 +4,7 @@ Se vuoi creare una pagina che elenca informazioni con la possibilità di espande
 $(function() {
 	$('tr.parent')
 		.css("cursor","pointer")
-		.attr("title","Click to expand/collapse")
+		.attr("title","Click per espandere/collassare")
 		.click(function(){
 			$(this).siblings('.child-'+this.id).toggle();
 		});
