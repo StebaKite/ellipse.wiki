@@ -17,7 +17,6 @@ $(function() {
 * su ciascun sottodettaglio legato inserisci una `class=child-ID` dove l'ID è quello del suo parent
 
 ### Esempio
-
 `<table id="detail_table" class="detail">
 	<col style="width:40px;">
 	<col style="width:80px;">
@@ -54,7 +53,54 @@ $(function() {
 		<td>More Stuff</td>
 		<td>40</td>
 	</tr>
+
+	<tr class="parent" id="row456">
+		<td>456</td>
+		<td colspan="2">Bill Brasky</td>
+		<td>50</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>A short description</td>
+		<td>10</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Another description</td>
+		<td>20</td>
+	</tr>
+	<tr class="child-row456">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>More Stuff</td>
+		<td>20</td>
+	</tr>
+
+	<tr class="parent" id="row789">
+		<td>789</td>
+		<td colspan="2">Phil Upspace</td>
+		<td>75</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-01-02</td>
+		<td>A short description</td>
+		<td>33</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-02-03</td>
+		<td>Another description</td>
+		<td>22</td>
+	</tr>
+	<tr class="child-row789">
+		<td>&nbsp;</td>
+		<td>2007-03-04</td>
+		<td>More Stuff</td>
+		<td>20</td>
+	</tr>
 </tbody>
 </table>
 `
-
