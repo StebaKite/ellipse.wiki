@@ -45,7 +45,7 @@ table.detail tr.parent {
 	<tr class="parent" id="row123">
 		<td>123</td>
 		<td colspan="2">Preventivo principale</td>
-		<td>100</td>
+		<td>12500</td>
 	</tr>
 	<tr class="child-row123">
 		<td>&nbsp;</td>
@@ -69,7 +69,7 @@ table.detail tr.parent {
 	<tr class="parent" id="row456">
 		<td>456</td>
 		<td colspan="2">Altro preventivo principale</td>
-		<td>50</td>
+		<td>3500</td>
 	</tr>
 	<tr class="child-row456">
 		<td>&nbsp;</td>
